@@ -1,0 +1,7 @@
+streamlit>=1.40
+groq
+pypdf
+faiss-cpu
+fastembed
+tokenizers
+numpy
